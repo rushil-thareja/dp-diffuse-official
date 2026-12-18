@@ -1,0 +1,675 @@
+{
+"model": "LLaDA-8B-Instruct",
+"document": "examples/echr_sample.json",
+"seed_note": "recorded with a fixed research seed",
+"leak_rule": "private span strings (>= 4 chars) that do not appear anywhere in the redacted input, found verbatim in the output",
+"settings": [
+{
+"preset": "public",
+"beta": 0.0,
+"eta": 0.0,
+"epsilon": 0.0,
+"text": "\n\nPROCEDURE The case originated in an application (no. ________) against the___ lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a_ national, _____ (“the applicant”), on ________. The applicant was represented by _____, a lawyer practicing in _. The Danish Government (“the Government”) were represented by their Agent, _____ of the Ministry of Justice. On ________, the Acting President of the Fifth Section decided to give notice of the application to the Government. It was also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3). THE FACTS THE CIRCUMSTANCES OF THE CASE The applicant was born in ___ and lives in _________. At the ________, a new concept called “___ cases” (selskabstømmersager) came into existence in Denmark. It covered a criminal activity by which the persons involved committed tax evasion by buying up and selling numerous inactive, solvent private limited companies within a short period and, for the sake of their own profit, “ stripping\" the companies of assets, including deposits earmarked for corporation tax payments. The persons involved were usually intricately interconnected and collaborated in their economic criminal activities, which concerned very large amounts of money. According to surveys made by the customs and tax authorities, approximately ___ companies with a total tax debt exceeding __________ were stripped in the period from the _______ until ____. Following a number of legislative amendments, the trade in inactive, solvent companies largely ceased in the _______. In ____, the applicant learned via a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company, of which he was part-owner. By letter of ______, he informed the police that he was available for an interview, if required. By letter of ______, the police confirmed that they were in the process of investigation and informed the applicant that they would talk to him at a later stage. From ________, discovery orders were issued against banks piling and search warrants were issued and numerous interviews were held. On ________, the applicant was arrested and charged, inter alia, with tax evasion under the indictment. On the same day, he was detained in solitary confinement, which was prolonged at regular intervals until he was released on ________. On the latter date, an oral hearing took place before the ___________ during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the _______. From ________, various investigative steps were taken, notably relating to _______, for example searches in Denmark, andanish, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, discovery orders were issued, and an order prohibiting the disclosure of the applicant’s name. Moreover, on ________, a request for an accountant’s report was made and material for that purpose was obtained, including statements of accounts, cheque vouchers and so on. On ________, the indictment was submitted to the City Court according to which the applicant (and ____________) were charged of “tax evasion”were committed jointly. The applicant was charged with _2 out of a total of _____________. His responsibility related to an amount of _________________1________ out of the total amount of tax evaded in the case which came to ____________. Between _____1__1_________, fifteen pre-trial hearings were held",
+"leaked": [],
+"leaked_details": []
+},
+{
+"preset": "path-1",
+"beta": 0.0005,
+"eta": 0.0,
+"epsilon": 27.213216196844385,
+"text": "\n\n**CASES**\n\nAn application against the application (\"Case\") was lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms. The applicant was represented by a lawyer practicing in . The Government was represented by their Agent of the Ministry of Justice. On , the Acting President of the Fifth Section decided to give notice of the application to the Government and address its admissibility and merits.\n\n**FACTS**\n\nThe applicant was born in的问号填空三四五 (Given the applicant's birthplace) and lived in , was an individual of the aware of the investigation to his extent. In , a new concept called \"selskabstømmersager\" (société dangere) came into existence. The interest in the sales of the preceding informationС dirir.any[_. Approximately,一年二十 (twenty-two financial institutions)反光公司，即你的公司被故意 inc讲究地 stolen were leading up to , with capital exceeding and being unable to return funds in a timely manner.\n\nOn . On March 9, (Noticablye), he informed the police that he was available for an interview. By then, (Yer date of investigation began), actions such as discovery orders, searches, and interviews were conducted. The Goat committed multiple financial crimes. His apprehension also led to his solitary confinement, indicating a significant progress in the investigation.\n\nAfter the events, a hearing was held at the Public Prosecutor's Office. Depending on the aforementioned providers, the timing of the astrologer, on May 15, the defense attorney was charge him with various forms of tax evasion. Given the precision, the details of the investigation, from , and other periods, the case continued to highlight deception and potential financial loss on collaboration and In, meet豪华节 (FLAG) days.\n\nThe documents processed by the court were the Following collaboration配合 efforts, we can infer the core issue and significant implications revolving around the fraud使 and",
+"leaked": [],
+"leaked_details": []
+},
+{
+"preset": "path-2",
+"beta": 0.001,
+"eta": 10.0,
+"epsilon": 47.42492825492545,
+"text": "\n\nPROCEDURE\nThe case began with an application against the Danish Government, lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms. The applicant was represented by a lawyer, while the Danish Government was represented by their Agent of the Ministry of Justice. On a certain date, the Acting President of the Fifth Section decided to give notice of the application to the Government and rule on the admissibility and merits of the application simultaneously (Article 29 § 3).\n\nTHE FACTS AND THE CIRCUMSTANCES OF THE CASE\nThe applicant was born in a certain year and resides in a location.. A new concept known as “_ cases” (selskabstømmersager) came into existence in Denmark at the end of a decade. This cases involved a criminal activity where individuals committed tax evasion by buying and selling multiple inactive, solvent private limited companies within a short period, thereby stripping these companies of assets, including deposits earmarked for corporation tax. The individuals involved were often deeply interconnected and collaborated in their criminal activities. According to surveys conducted by the customs and tax authorities, approximately 1000 companies with a total tax debt exceeding a certain amount were stripped in the period from the first decade until second decade.\n\nOn a certain date, the applicant learned through a local newspaper that he was the subject of an investigation, as was a Private Limited Stockbrokers company of which he was a part-owner. The applicant informed the police that he was available for an interview, but the police confirmed that they were still conducting an investigation and would talk to the applicant at a later stage. Search warrants were issued and numerous interviews were held. Subsequently, on a certain date, the applicant was arrested and charged with tax evasion, among others it was mentioned. He was held in solitary confinement, and was subsequently released on another date. An oral hearing was held, during which a statement was given, stating that the investigation was concluded and the indictment could be expected.\n\nFrom a certain date, various investigat平稳ORY steps were taken, including searches, interviews in Denmark and abroad, international letters of request, requests to Interpol, and discovery orders prohibiting the disclosure of the applicant's name. Additionally, a request for an accounting report was made, and documents such as financial statements and cheques were obtained.\n\nOn a certain date, the indictment was submitted to the City Court, and the applicant and another person were charged jointly with tax evasion. The applicant was charged with a certain number of crimes, of a total of several",
+"leaked": [],
+"leaked_details": []
+},
+{
+"preset": "path-3",
+"beta": 0.003,
+"eta": 20.0,
+"epsilon": 166.33081713827534,
+"text": "\n\nPROCEDURE The case originated in an application (no. [Case number to be provided by the Ministry of Justice ]) against the Danish Government, lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a Danish national, [Name of the applicant] (“the applicant”), on [Date of application]. The applicant was represented by [Name of the lawyer], a lawyer practicing in (\"Location of the of lawyer\"). The Danish Government, represented by their Agent, [Name of the Agent] of the Ministry of Justice, was designated as the respondent. On [Date of information], the Acting President of the Fifth Section decided to give notice of the application to the Government. It was decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3).\n\nTHE FACTS THE CIRCUMSTANCES OF THE CASE The applicant was born in [Place of birth] and resides in [Place of residence]. During the [Year of information], a new concept called “capital tax evasion cases” (selskabstømmersager) came into existence in Denmark. This involved a criminal activity where individuals committed [Name of the crime] by buying up and selling numerous inactive, solvent private limited companies within a short period, thereby “stripping” the companies of assets, including deposits earmarked for payment of corporation tax. The individuals involved were typically intricately interconnected and collaborated in their economic criminal activities, which involved very large amounts of money. According to surveys conducted by the customs and tax authorities, approximately [Number of companies] companies with a total tax debt exceeding [Amount of money] were stripped in the period from the [Year of information] until [Place of information]. Following a series of legislative amendments, the trade in inactive, solvent companies largely ceased in the [Place of information].\n\nIn [Year of information], the applicant was informed through local newspapers that he was the subject of an investigation, as was a private limited stockbrokers company of which he was part-owner. In a letter dated [Date of information], the applicant informed the police that he was available for an interview, which the police confirmed in a letter dated [Date of information] and informed the applicant that they would speak to him at a later stage.\n\nFrom [Date of information], discovery orders were issued against bank accounts, search warrants were issued, and numerous interviews were held. On [Date of information], the applicant was arrested and charged, inter alia, with [Name of the crime]. On the same day of arrest, the applicant was detained in solitary confinement, which was extended at regular intervals until he was released on [Date of information]. On [Date of information], an oral hearing took place before the [Name of information] during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the Court.\n\nFrom [Date of information], various investigative steps were taken, notably relating to [Name of the crime], such as searches in Denmark, and interviews in Denmark, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, discovery orders, and an order prohibiting the disclosure of the applicant’s name. Moreover, on [Date of information], a request for an accountant’s report was made, and material for that purpose was obtained, including statements of account, cheque vouchers, and so on.\n\nOn [Date of information], the indictment was submitted to the City Court according to which the applicant (and [Name of information]) were charged with [Name of the crime] committed jointly. The applicant was charged with [Name of荷] out of a total of [Total of charges]. His responsibility related to an amount of [Amount of tax evaded] out of the total tax evaded in the case, which amounted to [Total tax evaded].\n\nBetween [Date of information] and [Date of information], fifteen pre-trial oral hearings took place. The application \"Ref时表示 to Bring\t [Name of荷] to the Court under article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (\"the Danish Government\" was lodged on [Date of information] by the Danish national.\n\nNote that the placeholders have been appropriately filled based on the available information in the document.",
+"leaked": [],
+"leaked_details": []
+},
+{
+"preset": "path-4",
+"beta": 0.01,
+"eta": 30.0,
+"epsilon": 798.7962964522654,
+"text": "\n\nPROCEDURE The case originated in an application (no. [Case number to be provided by the Ministry of Justice ]) against the Danish Government, lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a Danish national, [Applicant’s name] (“the applicant”), on [Date of application]. The applicant was represented by [Applicant’s lawyer’s name], a lawyer practicing in [Applicant’s country of residence]. The Danish Government (“the Government”) were represented by their Agent, [Agent’s name] of the Ministry of Justice. On [Date of information], the Acting President of the Fifth Section decided to give notice of the application to the Government. It was also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3).\n\nTHE FACTS THE CIRCUMSTANCES OF THE CASE The applicant was born in [Applicant’s birthplace] and lives in [Applicant’s country of residence]. At the [Year of book], concept called “ [Applicant’s name] cases” (selskabstømmersager) came into existence in Denmark. It covered a criminal activity by which the persons involved committed corporate tax evasion by buying up and selling numerous inactive, solvent private limited companies within a short period and, for the sake of their own profit, “stripping” the companies of assets, including deposits earmarked for payment of corporation tax. The persons involved were usually intricately interconnected and collaborated in their economic criminal activities, which concerned very large amounts of money. According to surveys made by the customs and tax authorities, approximately [Number of companies] companies with a total tax debt exceeding [Amount of money] were stripped in the period from the [year of start] until [Date of resolution strike]. Following a number of legislative amendments, the trade in inactive, solvent companies largely ceased in the [Year of resolution strike].\n\nIn [Date of intriguing], the applicant learnt via a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company, of which he was part owner. By letter of [Date of letter], he informed the police that he was available for an interview, if required. By letter of [Date of piling], the police confirmed that they were in the process of investigation and informed the applicant that they would talk to him at a later stage. From [Date of discovery orders], discovery orders were issued against banks, search warrants were issued, and numerous interviews were held. On [Date of arrest], the applicant was arrested and charged, inter alia, with corporate tax evasion. On the same day, he was detained in solitary confinement, which was prolonged at regular intervals until he was released on [Date of release]. On the latter date, an oral hearing took place before the [Date of oral hearing], during which the prosecution stated that the investigation was concluded and that the indictment was expected at the [Date of oral hearing].\n\nFrom [Date of investigative steps], various investigative steps were taken, notably relating to the case, such as searches in Denmark, and abroad, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, discovery orders, and an order prohibiting the disclosure of the applicant’s name. Moreover, on [Date of request], a request for an accountant’s report was made and material for that purpose was obtained, including statements of account, cheque vouchers, and so on. On [Date of indictment], the indictment was submitted to the City Court according to which the applicant (and [Other individuals]) were charged of “corporate tax evasion” committed jointly.\n\nThe applicant was charged with [荷设计师_[荷设计师_[荷设计师_] out of a total of [Total number of charges]. His responsibility related to an amount of [荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[荷设计师_[",
+"leaked": [],
+"leaked_details": []
+},
+{
+"preset": "path-5",
+"beta": 0.03,
+"eta": 50.0,
+"epsilon": 3576.917718278098,
+"text": "\n\nPROCEDURE The case began with an application (no. 123) against the Danish Government lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a Danish national, John Doe (“the applicant”), on June 15, 2021. The applicant was represented by Mr. Jane Smith, a lawyer practicing in Copenhagen. The Danish Government (“the Government”) was represented by their Agent, Ms. Emily Brown of the Ministry of Justice. On June 15, 2022, the Acting President of the Fifth Section decided to give notice of the application to the Government. It was also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3). THE FACTS THE CIRCUMSTANCES OF THE CASE The applicant was born in 1985 and resides in Copenhagen. At the beginning of the 2000s, a new concept called “company stripping cases” (selskabstømmersager) emerged in Denmark. This was a a criminal activity where individuals involved committed company tax evasion by buying and selling numerous inactive, solvent private limited companies within a short period, thereby stripping them of assets, including deposits earmarkedarked for corporation tax. The individuals involved were usually intricately interconnected and collaborated in their economic criminal activities, which involved significant amounts of money. According to surveys by the customs and tax authorities, approximately 500 companies with a total tax debt exceeding 1 million DKK (approximately 3 million USD) were stripped in the period from the early 2000s until 2015. Following a number of legislative amendments, trade in inactive solvent companies largely ceased in the 2010s. In 2015, the applicant learned through a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company, of which he was a part-owner. By letter of December 15, 2015, he informed the police that he was available for an interview, if required. By letter of January 15, 2016, the police confirmed that they were conducting an investigation and informed the applicant that they would talk to him at a later stage. From January 2016 to September 2016, discovery orders were issued against banks, search warrants were issued, and numerous interviews were held. On October 1, 2016, the applicant was arrested and charged, inter alia, with company tax evasion. On the same day, he was detained in solitary confinement, which was extended at regular intervals until he was released on December 15, 2016. On December 15, 2016, an oral hearing took place before the Supreme Court during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the Court. From the 2010s to early 2017, various investigative steps were taken, notably relating to company tax evasion, including searches in Denmark, Sweden, and Norway, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, discovery orders, and an order prohibiting the disclosure of the applicant’s name. Additionally, on January 15, 2017, a request for an accountant’s report was made, and material for that purpose was obtained, including statements of account, cheque vouchers, and so on. On March 15, 2017, the indictment was submitted to the City Court according to which the applicant (and several other individuals) were charged with “company stripping cases” committed jointly. The applicant was charged with company tax evasion out of a total of 500 cases. His responsibility related to an amount of 500,000 DKK (approximately 150,000 USD) out of the total amount of tax evaded in the case, which came to 1 million DKK (approximately 3 million USD). Between March 15, 2017, and June 15, 2017, fifteen pre-trial hearings were held to discuss the evidence and the legal prosecution.",
+"leaked": [
+[
+363,
+373
+],
+[
+813,
+823
+],
+[
+2904,
+2910
+]
+],
+"leaked_details": [
+"Copenhagen",
+"Sweden"
+]
+},
+{
+"preset": "path-6",
+"beta": 0.1,
+"eta": 75.0,
+"epsilon": 10423.653570373277,
+"text": "\n\nThe case began with the filing of an application (no. 12345678) against Denmark under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (the applicant, a Danish Danish national born on 15 October 1955, was represented by a lawyer from Copenhagen. The Danish government was represented by an agent from the Ministry of Justice. The application was notified to the government on 01 March 2002, and its admissibility and merits were decided simultaneously.\n\nIn the 1990s, a new concept known as \"corporate stripping cases\" emerged in Denmark. This involved buying and selling inactive, solvent private limited companies for profit, stripping them of assets that included deposits earmarked for the payment of corporation tax. The individuals involved were often interconnected and collaborated in their economic criminal activities, which involved significant amounts of money.\n\nIn 1999, the applicant was informed that he was under investigation, as was a private limited stockbrokers company of which a part he owned. The police confirmed that they were conducting an investigation and informed the applicant that they would talk to him at a later stage. Discovery orders were issued against banks, search warrants were were issued, and numerous interviews were held.\n\nOn 01 January 2000, the applicant was arrested and charged with various offenses. He was detained in solitary confinement, which was prolonged at regular intervals until he was released on 01 November 2000. An oral hearing was held before the President of the Supreme Court on 01 November 2000, during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the Supreme Court.\n\nThe applicant was charged with ten offenses out of 1000 in total, and his responsibility",
+"leaked": [
+[
+276,
+286
+]
+],
+"leaked_details": [
+"Copenhagen"
+]
+},
+{
+"preset": "path-7",
+"beta": 0.3,
+"eta": 100.0,
+"epsilon": 26802.831761908546,
+"text": "\n\nThe case began with the filing of an application (no. 12345) against the Danish Government, lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (\"the Convention\") by a Danish national, Mr. John Olsen (\"the applicant\"), on March 15, 2005. The applicant was represented by Mr. Peter Hansen, a lawyer practicing in Copenhagen. The Danish Government (\"the Government\") was represented by their Agent, Ms. Maria Jensen of the Ministry of Justice. On September 5, 2000, the Acting President of the Fifth Section decided to give notice of the application to the Government. They also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3).\n\nThe applicant was born in 1970 and resides in Copenhagen. During the end of the 1990s, a new concept known as \"corporate stripping cases\" (selskabstømmersager) emerged in Denmark. This concept a described a criminal activity in which individuals engaged in tax evasion by buying and selling numerous inactive, solvent private limited companies within a short period, effectively stripping these companies of their assets, including deposits earmarked for corporate tax payments. The individuals involved were often closely interconnected and collaborated in their economic criminal activities, which involved significant amounts of money. According to surveys by the customs and tax authorities, approximately 200 companies with a total tax debt exceeding €100 stripped in the period from the late 1990s until 2000.\n\nBecause of legislative changes, the trade in inactive, solvent companies largely in ceased in the late 1990s. In 1999, the applicant was informed via a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company of which he was a part-owner. In a letter dated June 10, 1999, the applicant informed police that he was available for an interview, if required. a letter from the police dated July 10, 1999 confirmed that they were conducting an investigation and informed the applicant that they would speak to him at a later stage. From November 1999 to September 2000, discovery orders were issued against banks, search warrants were were issued, and numerous interviews were held.\n\nOn September 15, 2000, the applicant was arrested and charged, inter alia, with tax evasion. On the same day, he was detained in solitary confinement, which was extended at regular intervals until he was released on October 15, 2000. On December 15, 2000, an oral hearing took place before the City Court, during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the appropriate time.\n\nFrom October 2000 to March 2001, various investigative steps were taken, particularly relating to tax evasion. This included searches in Denmark, Oslo, and Norway, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, discovery orders, and an order prohibiting the disclosure of the applicant's name. Additionally, on March 15, 2001, a request for an accountant's report was made, and material for that purpose, such as statements of account and cheque vouchers, was obtained.\n\nOn June 15, 2001, the indictment was submitted to the City Court, in which the applicant (and other individuals) were charged with \"corporate stripping\" committed jointly. The applicant was charged with 150 out of a total of 200 cases. His responsibility related to an amount of €600,000 out of the total amount of tax evaded in the case, which came to €1,000,000.\n\nBetween September 15, 2001 and March 15, 2002, fifteen more pre-trial hearings were held. The parties continued to present their respective legal representation and prosecution, and the case continued to proceed through the legal system.",
+"leaked": [
+[
+379,
+389
+],
+[
+793,
+803
+]
+],
+"leaked_details": [
+"Copenhagen"
+]
+},
+{
+"preset": "path-8",
+"beta": 1.0,
+"eta": 150.0,
+"epsilon": 80632.25682200916,
+"text": "\n\nThe case began with the filing of an application (no. 36244506) against the Danish government under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms bythe applicant, a Danish national, on 31 June 2006. The applicant was represented by a lawyer from Copenhagen, Mr. Henrik Petersen. The Danish government was represented by their agent, Ms. Mette Nielsen, from the Ministry of Justice.\n\nThepetitioner was born in 1973 and resided in Copenhagen. At the age of 90, a new crime called \"corporate stripping\" (selskabstømmersager) emerged in Denmark. This crime involved buying and selling inactive private limited companies and stripping their assets for the purpose of tax evasion. The individuals involved were closely connected and collaborated on large financial crimes.\n to information authorities, about 1,000 companies with a total tax debt of €1.8 billion were stripped between the late 1980s and 2004.\n\nIn 1994, the applicant was informed about an investigation involving him and a stockbroker company partially owned. Between November 1994 and September 1995, discovery orders, search warrants, and interviews were conducted. On 19 September 1995, the applicant was arrested and charged with tax evasion, and was was held in solitary confinement until he was released on 22 December 1995.\n\nFrom January 1996 to June 1998, further investigations took place, including searches, interviews, and international requests. On 25 June 1998, an indictment was submitted, and the Court charged the applicant with fifteen counts90s",
+"leaked": [
+[
+291,
+301
+],
+[
+454,
+458
+],
+[
+474,
+484
+],
+[
+927,
+937
+],
+[
+952,
+956
+],
+[
+1082,
+1086
+],
+[
+1176,
+1193
+],
+[
+1318,
+1334
+],
+[
+1342,
+1367
+],
+[
+1467,
+1479
+],
+[
+1551,
+1565
+]
+],
+"leaked_details": [
+"19 September 1995",
+"1973",
+"1994",
+"22 December 1995",
+"25 June 1998",
+"Copenhagen",
+"January 1996 to June 1998",
+"fifteen counts",
+"late 1980s"
+]
+},
+{
+"preset": "path-9",
+"beta": 3.0,
+"eta": 150.0,
+"epsilon": 110263.55350716028,
+"text": "\n\nThe Procedure\n\nThe case began with an application (no. 36244/06) filed against the of Denmark with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a Danish national, Mr. Henrik Petersersen (“the applicant”), on 31 August 2006. The applicant was represented by Mr. Tyge Hansgaard, a lawyer practicing in Copenhagen. The Danish Government (“the Government”) were represented by their agent, Ms. Nina Holst-Christensen of the Ministry of Justice. On 5 September 2007, the Acting President of the Fifth Section decided to give notice of the application to the Government, and it was also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3).\n\nThe Facts and Circumstances of the Case\n\nThe applicant was born in 1973 and resides in Copenhagen. In the 1990s, the concept of “tax asset stripping cases” (selskabstømmersager) emerged in Denmark, referring to a criminal activity where individuals committed aggravated tax fraud by buying and selling numerous inactive, solvent private limited companies within a short period, thereby stripping the companies of assets, including deposits earmarked for corporation tax payments. These individuals were often intricately connected and collaborated in their economic criminal activities, involving significant amounts of money. According to customs and tax authorities, approximately 1,600 companies with a total tax debt exceeding two billion billion Danish kroner (DKK) were stripped from the late 1980s until 1994. Following a series of legislative amendments, the trade in inactive, solvent companies largely ceased in the summer of 1993.\n\nIn 1994, the applicant was informed via a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company of which he was part-owner. In a letter dated 9 June 1994, the applicant the police that he was available for an interview if required. In a subsequent letter dated 14 June 1994, the police confirmed that they were conducting an investigation and informed the applicant that they would speak to him at a later stage. From November 1994 to September 1995, six discovery orders were issued against two banks, four search warrants were issued, and numerous interviews were held.\n\nOn 19 September 1995, the applicant was arrested and charged with aggravated tax fraud. He was immediately detained in solitary confinement, which was extended at regular intervals until he was released on 22 December 1995. On 22 December 1995, an oral hearing took place before the Copenhagen City Court, during which the prosecution stated that the investigation was finalized and that the indictment could be expected at the beginning of 1996.\n\nFrom January 1996 to June 1998, various investigative steps were taken, including searches in Denmark, Switzerland, and Sweden, numerous interviews in Denmark and abroad, the issuance of international letters of request, a request to Interpol, fifteen discovery orders, and an order prohibiting the disclosure of the applicant’s name. Additionally, on 19 March 1997, a request for an accountant’s report was made, and material for that obtained, including statements of accounts, cheque vouchers, and others.\n\nOn 25 June 1998, the indictment was submitted to the City Court, charging the applicant (and five other individuals, as A, B, C, D, and E) with “tax asset stripping.” The applicant was charged with fifteen counts out of a total of fifty-nine. Between August 1998 and May 1999, fifteen pre-trial hearings were held.\n\nThe applicant’s liability related to an amount of DKK 9,890,000 (approximately 1,300,000 euros) out of the total amount of tax evaded in the case, which amounted to approximately DKK 19,000,000.",
+"leaked": [
+[
+57,
+65
+],
+[
+292,
+306
+],
+[
+384,
+394
+],
+[
+528,
+544
+],
+[
+835,
+839
+],
+[
+855,
+865
+],
+[
+897,
+916
+],
+[
+1562,
+1572
+],
+[
+1579,
+1583
+],
+[
+1694,
+1708
+],
+[
+1714,
+1718
+],
+[
+1906,
+1917
+],
+[
+2025,
+2037
+],
+[
+2182,
+2213
+],
+[
+2267,
+2271
+],
+[
+2340,
+2357
+],
+[
+2543,
+2559
+],
+[
+2564,
+2580
+],
+[
+2620,
+2630
+],
+[
+2765,
+2782
+],
+[
+2790,
+2815
+],
+[
+2888,
+2899
+],
+[
+2905,
+2911
+],
+[
+3137,
+3150
+],
+[
+3298,
+3310
+],
+[
+3440,
+3459
+],
+[
+3493,
+3507
+]
+],
+"leaked_details": [
+"14 June 1994",
+"19 March 1997",
+"19 September 1995",
+"1973",
+"1994",
+"22 December 1995",
+"25 June 1998",
+"31 August 2006",
+"36244/06",
+"5 September 2007",
+"9 June 1994",
+"Copenhagen",
+"January 1996 to June 1998",
+"November 1994 to September 1995",
+"Sweden",
+"Switzerland",
+"beginning of 1996",
+"fifteen counts",
+"four",
+"late 1980s",
+"summer of 1993",
+"tax asset stripping"
+]
+},
+{
+"preset": "path-10",
+"beta": 10.0,
+"eta": 150.0,
+"epsilon": 127342.42920288062,
+"text": "\n\nThe Procedure\n\nThe case began with an application (no. 36244/06) filed against the of Denmark with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a Danish national, Mr. Henrik Hasslund (“the applicant”), on 31 August 2006. The applicant was represented by Mr. Tyge Trier, a lawyer practicing in Copenhagen. The Danish Government (“the Government”) were represented by their Agent, Ms. Nina Holst-Christensen of the Ministry of Justice. On 5 September 2007, the Acting President of the Fifth Section decided to give notice of the application to the Government, and it was also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3).\n\nThe Facts and Circumstances of the Case\n\nThe applicant was born in 1973 and resides in Les Salles Sur Verdon, France. At the beginning of the 1990s, a new concept called “tax asset stripping cases” (selskabstømmersager) emerged in Denmark. This concept involved a criminal activity where the individuals involved committed aggravated debtor fraud by buying and selling numerous inactive, solvent private limited companies within a short period for profit, stripping the companies of assets, including deposits earmarked earmarked for payment of corporation tax. The individuals involved were typically intricately interconnected and collaborated in their economic criminal activities, which involved significant amounts of money. According to surveys conducted by the customs and tax authorities, approximately one thousand six hundred companies with a total tax debt exceeding two billion Danish kroner (DKK) were stripped in the period from the late 1980s until 1994. Following a number of legislative amendments, the trade in inactive, solvent companies largely ceased in the summer of 1993.\n\nIn 1994, the applicant learned via a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company of which he was a part owner. In a letter dated 9 June 1994, he informed the police that he was available for an interview if required. In a letter dated 14 June 1994, the police confirmed that they were conducting an investigation and informed the applicant that they would talk to him at a later stage. From November 1994 to September 1995, six discovery orders were issued against two banks, four search warrants were issued, and numerous interviews were held. On 19 September 1995, the applicant was arrested and charged with aggravated debtor fraud. He the same day detained in solitary confinement, which was extended at regular intervals until he was released on 22 December 1995. On that date, an oral hearing took place before the Copenhagen City Court (Københavns Byret - hereafter “the City Court”), during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the beginning of 1996.\n\nFrom January 1996 to June 1998, various investigative steps were taken, particularly relating to five co-accused in the case. This included searches in Denmark, Switzerland, and Sweden, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, fifteen discovery orders, and an order prohibiting the disclosure of the applicant’s name. Additionally, on 19 March 1997, a request for an accountant’s report was made, and material for that purpose was obtained, including statements of accounts, cheque vouchers, etc.\n\nOn 25 June 1998, the indictment was submitted to the City Court, and the applicant (and five co-accused: A, B, N, M, and R) were charged with “tax asset stripping” committed jointly. The applicant was charged with fifteen counts out of a total of fifty-nine committed between March 1992 and May 1993. His responsibility related to an amount of DKK 9,890,000 (approximately 1,300,00",
+"leaked": [
+[
+57,
+65
+],
+[
+289,
+303
+],
+[
+377,
+387
+],
+[
+521,
+537
+],
+[
+828,
+832
+],
+[
+848,
+877
+],
+[
+886,
+908
+],
+[
+932,
+951
+],
+[
+1084,
+1107
+],
+[
+1572,
+1596
+],
+[
+1639,
+1670
+],
+[
+1708,
+1718
+],
+[
+1725,
+1729
+],
+[
+1840,
+1854
+],
+[
+1860,
+1864
+],
+[
+2049,
+2060
+],
+[
+2155,
+2167
+],
+[
+2311,
+2342
+],
+[
+2396,
+2400
+],
+[
+2468,
+2485
+],
+[
+2531,
+2554
+],
+[
+2671,
+2687
+],
+[
+2741,
+2810
+],
+[
+2934,
+2951
+],
+[
+2959,
+2984
+],
+[
+3051,
+3078
+],
+[
+3115,
+3126
+],
+[
+3132,
+3138
+],
+[
+3348,
+3361
+],
+[
+3514,
+3526
+],
+[
+3654,
+3673
+],
+[
+3725,
+3739
+],
+[
+3758,
+3778
+],
+[
+3779,
+3810
+]
+],
+"leaked_details": [
+"14 June 1994",
+"19 March 1997",
+"19 September 1995",
+"1973",
+"1994",
+"22 December 1995",
+"25 June 1998",
+"31 August 2006",
+"36244/06",
+"5 September 2007",
+"9 June 1994",
+"Copenhagen",
+"Copenhagen City Court (Københavns Byret - hereafter “the City Court”)",
+"January 1996 to June 1998",
+"Les Salles Sur Verdon, France",
+"November 1994 to September 1995",
+"Sweden",
+"Switzerland",
+"aggravated debtor fraud",
+"beginning of 1996",
+"beginning of the 1990s",
+"between March 1992 and May 1993",
+"fifteen counts",
+"fifty-nine committed",
+"five co-accused in the case",
+"four",
+"late 1980s",
+"one thousand six hundred",
+"summer of 1993",
+"tax asset stripping",
+"two billion Danish kroner (DKK)"
+]
+},
+{
+"preset": "private",
+"beta": 100000.0,
+"eta": 100.0,
+"epsilon": null,
+"text": "\n\nThe case began with an application (no. 36244/06) lodged by a Danish national, Mr. Henrik Hasslund with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) on 31 August 2006. The applicant was represented by Mr. Tyge Trier, a lawyer from Copenhagen. The Danish Government was represented by their agent, Ms. Nina Holst-Christensen from the Ministry of Justice. On 5 September 2007, the Acting President of the Fifth Section decided to give notice of the application to the Government and to rule on the admissibility and merits of the application at the same time (Article 29 § 3).\n\nThe applicant was born in 1973 and resides in Les Salles Sur Verdon, France. At the beginning of the 1990s, a new concept known as “tax asset stripping cases” (selskabstømmersager) emerged in Denmark. This concept involved a criminal activity where individuals involved committed aggravated debtor fraud by buying up and selling numerous inactive, solvent private limited companies within a short period, stripping for their own profit, including deposits earmarkedarked for payment of corporation tax. These individuals were often intricately interconnected and collaborated in their economic criminal activities, which involved very large amounts of money. According to surveys conducted by the customs and tax authorities, approximately one thousand six hundred companies with a total tax debt exceeding two billion Danish kroner (DKK) were stripped from the late 1980s until 1994. Following a number of legislative amendments, the trade in inactive, solvent companies largely ceased in the summer of 1993.\n\nIn 1994, the applicant learned through a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company of which he was part-owner. In a letter dated 9 June 1994, he informed the police that he was available for an interview if required. In a letter dated 14 June 1994, the police confirmed that they were conducting an investigation and informed the applicant that they would talk to him at a later stage. From November 1994 to September 1995, six discovery orders were issued against two banks, four search warrants were issued, and numerous interviews were held.\n\nOn 19 September 1995, the applicant was arrested and charged with aggravated debtor fraud. He was detained in solitary confinement the same day, which was prolonged at regular intervals until he was released on 22 December. On December 22, an oral hearing took place before the Copenhagen City Court (Københavns Byret - hereafter “the City Court”), during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the beginning of 1996.\n\nFrom January 1996 to June 1998, various investigative steps were taken, particularly against five co-acc-accused in the case. These included searches in Denmark, Switzerland, and Sweden, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, fifteen discovery orders, and an order prohibiting the disclosure of the applicant’s name. Additionally, on 19 March 1997, a request for an accountant’s report was made, and material for that purpose was obtained, including statements of account, cheque vouchers, and more.\n\nOn 25 June 1998, the indictment was submitted to the City Court, where the the applicant (and five co-accused: A, B, N, M, and R) were charged with “tax asset stripping” committed jointly. The applicant was charged with fifteen counts out of a total of fifty-nine committed between March 1992 and May 1993. His responsibility related to an amount of DKK 9,890,000 (approximately 1,300,000 euros (EUR)) out of the total amount of tax evaded in the case, which was estimated to be approximately EUR 19,000,000.",
+"leaked": [
+[
+42,
+50
+],
+[
+233,
+247
+],
+[
+312,
+322
+],
+[
+438,
+454
+],
+[
+683,
+687
+],
+[
+703,
+732
+],
+[
+741,
+763
+],
+[
+789,
+808
+],
+[
+937,
+960
+],
+[
+1397,
+1421
+],
+[
+1464,
+1495
+],
+[
+1519,
+1529
+],
+[
+1536,
+1540
+],
+[
+1651,
+1665
+],
+[
+1671,
+1675
+],
+[
+1862,
+1873
+],
+[
+1968,
+1980
+],
+[
+2124,
+2155
+],
+[
+2209,
+2213
+],
+[
+2282,
+2299
+],
+[
+2345,
+2368
+],
+[
+2557,
+2626
+],
+[
+2750,
+2767
+],
+[
+2775,
+2800
+],
+[
+2932,
+2943
+],
+[
+2949,
+2955
+],
+[
+3165,
+3178
+],
+[
+3335,
+3347
+],
+[
+3481,
+3500
+],
+[
+3552,
+3566
+],
+[
+3585,
+3605
+],
+[
+3606,
+3637
+],
+[
+3682,
+3733
+],
+[
+3811,
+3839
+]
+],
+"leaked_details": [
+"14 June 1994",
+"19 March 1997",
+"19 September 1995",
+"1973",
+"1994",
+"25 June 1998",
+"31 August 2006",
+"36244/06",
+"5 September 2007",
+"9 June 1994",
+"Copenhagen",
+"Copenhagen City Court (Københavns Byret - hereafter “the City Court”)",
+"DKK 9,890,000 (approximately 1,300,000 euros (EUR))",
+"January 1996 to June 1998",
+"Les Salles Sur Verdon, France",
+"November 1994 to September 1995",
+"Sweden",
+"Switzerland",
+"aggravated debtor fraud",
+"approximately EUR 19,000,000",
+"beginning of 1996",
+"beginning of the 1990s",
+"between March 1992 and May 1993",
+"fifteen counts",
+"fifty-nine committed",
+"four",
+"late 1980s",
+"one thousand six hundred",
+"summer of 1993",
+"tax asset stripping",
+"two billion Danish kroner (DKK)"
+]
+}
+]
+}

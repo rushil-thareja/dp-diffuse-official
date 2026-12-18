@@ -1,0 +1,283 @@
+{
+ "id": "echr-sample-0",
+ "source": "European Court of Human Rights judgment (public case law), annotated with private spans as in the Text Anonymization Benchmark (TAB). First 950 tokens of the document.",
+ "text": "PROCEDURE The case originated in an application (no. 36244/06) against the Kingdom of Denmark lodged with the Court under Article 34 of the Convention for the Protection of Human Rights and Fundamental Freedoms (“the Convention”) by a Danish national, Mr Henrik Hasslund (“the applicant”), on 31 August 2006. The applicant was represented by Mr Tyge Trier, a lawyer practising in Copenhagen. The Danish Government (“the Government”) were represented by their Agent, Ms Nina Holst-Christensen of the Ministry of Justice. On 5 September 2007 the Acting President of the Fifth Section decided to give notice of the application to the Government. It was also decided to rule on the admissibility and merits of the application at the same time (Article 29 § 3). THE FACTS THE CIRCUMSTANCES OF THE CASE The applicant was born in 1973 and lives in Les Salles Sur Verdon, France. At the beginning of the 1990s a new concept called “tax asset stripping cases” (selskabstømmersager) came into existence in Denmark. It covered a criminal activity by which the persons involved committed aggravated debtor fraud by buying up and selling numerous inactive, solvent private limited companies within a short period and, for the sake of their own profit, “stripping” the companies of assets, including deposits earmarked for payment of corporation tax. The persons involved were usually intricately interconnected and collaborated in their economic criminal activities, which concerned very large amounts of money. According to surveys made by the customs and tax authorities, approximately one thousand six hundred companies with a total tax debt exceeding two billion Danish kroner (DKK) were stripped in the period from the late 1980s until 1994. Following a number of legislative amendments, the trade in inactive, solvent companies largely ceased in the summer of 1993. In 1994, the applicant learnt via a local newspaper that he was the subject of an investigation, as was a private limited stockbrokers company, of which he was part owner. By letter of 9 June 1994 he informed the police that he was available for an interview, if required. By letter of 14 June 1994 the police confirmed that they were in the process of investigation and informed the applicant that they would talk to him at a later stage. From November 1994 to September 1995, six discovery orders were issued against two banks, four search warrants were issued and numerous interviews were held. On 19 September 1995 the applicant was arrested and charged, inter alia, with aggravated debtor fraud. On the same day he was detained in solitary confinement, which was prolonged at regular intervals until he was released on 22 December 1995. On the latter date, an oral hearing took place before the Copenhagen City Court (Københavns Byret - hereafter “the City Court”), during which the prosecution stated that the investigation was concluded and that the indictment could be expected at the beginning of 1996. From January 1996 to June 1998 various investigative steps were taken, notably relating to five co-accused in the case, for example searches in Denmark, Switzerland and Sweden, numerous interviews in Denmark and abroad, international letters of request, a request to Interpol, fifteen discovery orders and an order prohibiting the disclosure of the applicant’s name. Moreover, on 19 March 1997 a request for an accountant’s report was made and material for that purpose was obtained, including statements of account, cheque vouchers and so on. On 25 June 1998, the indictment was submitted to the City Court according to which the applicant (and five co-accused: A, B, N, M and R) were charged of “tax asset stripping” committed jointly. The applicant was charged with fifteen counts out of a total of fifty-nine committed between March 1992 and May 1993. His responsibility related to an amount of DKK 9,890,000 (approximately 1,300,000 euros (EUR)) out of the total amount of tax evaded in the case which came to approximately EUR 19,000,000. Between 14 August 1998 and 10 March 1999, fifteen pre-trial",
+ "spans": [
+  {
+   "start": 53,
+   "end": 61,
+   "label": "CODE",
+   "text": "36244/06"
+  },
+  {
+   "start": 75,
+   "end": 93,
+   "label": "ORG",
+   "text": "Kingdom of Denmark"
+  },
+  {
+   "start": 235,
+   "end": 241,
+   "label": "DEM",
+   "text": "Danish"
+  },
+  {
+   "start": 252,
+   "end": 270,
+   "label": "PERSON",
+   "text": "Mr Henrik Hasslund"
+  },
+  {
+   "start": 293,
+   "end": 307,
+   "label": "DATETIME",
+   "text": "31 August 2006"
+  },
+  {
+   "start": 342,
+   "end": 355,
+   "label": "PERSON",
+   "text": "Mr Tyge Trier"
+  },
+  {
+   "start": 380,
+   "end": 390,
+   "label": "LOC",
+   "text": "Copenhagen"
+  },
+  {
+   "start": 466,
+   "end": 491,
+   "label": "PERSON",
+   "text": "Ms Nina Holst-Christensen"
+  },
+  {
+   "start": 523,
+   "end": 539,
+   "label": "DATETIME",
+   "text": "5 September 2007"
+  },
+  {
+   "start": 823,
+   "end": 827,
+   "label": "DEM",
+   "text": "1973"
+  },
+  {
+   "start": 841,
+   "end": 870,
+   "label": "LOC",
+   "text": "Les Salles Sur Verdon, France"
+  },
+  {
+   "start": 879,
+   "end": 901,
+   "label": "DATETIME",
+   "text": "beginning of the 1990s"
+  },
+  {
+   "start": 924,
+   "end": 943,
+   "label": "MISC",
+   "text": "tax asset stripping"
+  },
+  {
+   "start": 1076,
+   "end": 1099,
+   "label": "MISC",
+   "text": "aggravated debtor fraud"
+  },
+  {
+   "start": 1575,
+   "end": 1599,
+   "label": "QUANTITY",
+   "text": "one thousand six hundred"
+  },
+  {
+   "start": 1642,
+   "end": 1673,
+   "label": "QUANTITY",
+   "text": "two billion Danish kroner (DKK)"
+  },
+  {
+   "start": 1711,
+   "end": 1721,
+   "label": "DATETIME",
+   "text": "late 1980s"
+  },
+  {
+   "start": 1728,
+   "end": 1732,
+   "label": "DATETIME",
+   "text": "1994"
+  },
+  {
+   "start": 1843,
+   "end": 1857,
+   "label": "DATETIME",
+   "text": "summer of 1993"
+  },
+  {
+   "start": 1862,
+   "end": 1866,
+   "label": "DATETIME",
+   "text": "1994"
+  },
+  {
+   "start": 2044,
+   "end": 2055,
+   "label": "DATETIME",
+   "text": "9 June 1994"
+  },
+  {
+   "start": 2145,
+   "end": 2157,
+   "label": "DATETIME",
+   "text": "14 June 1994"
+  },
+  {
+   "start": 2304,
+   "end": 2335,
+   "label": "DATETIME",
+   "text": "November 1994 to September 1995"
+  },
+  {
+   "start": 2337,
+   "end": 2340,
+   "label": "QUANTITY",
+   "text": "six"
+  },
+  {
+   "start": 2378,
+   "end": 2381,
+   "label": "QUANTITY",
+   "text": "two"
+  },
+  {
+   "start": 2389,
+   "end": 2393,
+   "label": "QUANTITY",
+   "text": "four"
+  },
+  {
+   "start": 2460,
+   "end": 2477,
+   "label": "DATETIME",
+   "text": "19 September 1995"
+  },
+  {
+   "start": 2535,
+   "end": 2558,
+   "label": "MISC",
+   "text": "aggravated debtor fraud"
+  },
+  {
+   "start": 2683,
+   "end": 2699,
+   "label": "DATETIME",
+   "text": "22 December 1995"
+  },
+  {
+   "start": 2759,
+   "end": 2828,
+   "label": "ORG",
+   "text": "Copenhagen City Court (Københavns Byret - hereafter “the City Court”)"
+  },
+  {
+   "start": 2952,
+   "end": 2969,
+   "label": "DATETIME",
+   "text": "beginning of 1996"
+  },
+  {
+   "start": 2976,
+   "end": 3001,
+   "label": "DATETIME",
+   "text": "January 1996 to June 1998"
+  },
+  {
+   "start": 3062,
+   "end": 3089,
+   "label": "MISC",
+   "text": "five co-accused in the case"
+  },
+  {
+   "start": 3124,
+   "end": 3135,
+   "label": "LOC",
+   "text": "Switzerland"
+  },
+  {
+   "start": 3140,
+   "end": 3146,
+   "label": "LOC",
+   "text": "Sweden"
+  },
+  {
+   "start": 3248,
+   "end": 3255,
+   "label": "QUANTITY",
+   "text": "fifteen"
+  },
+  {
+   "start": 3351,
+   "end": 3364,
+   "label": "DATETIME",
+   "text": "19 March 1997"
+  },
+  {
+   "start": 3518,
+   "end": 3530,
+   "label": "DATETIME",
+   "text": "25 June 1998"
+  },
+  {
+   "start": 3617,
+   "end": 3651,
+   "label": "MISC",
+   "text": "five co-accused: A, B, N, M and R)"
+  },
+  {
+   "start": 3669,
+   "end": 3688,
+   "label": "MISC",
+   "text": "tax asset stripping"
+  },
+  {
+   "start": 3740,
+   "end": 3754,
+   "label": "MISC",
+   "text": "fifteen counts"
+  },
+  {
+   "start": 3773,
+   "end": 3793,
+   "label": "MISC",
+   "text": "fifty-nine committed"
+  },
+  {
+   "start": 3794,
+   "end": 3825,
+   "label": "DATETIME",
+   "text": "between March 1992 and May 1993"
+  },
+  {
+   "start": 3870,
+   "end": 3921,
+   "label": "QUANTITY",
+   "text": "DKK 9,890,000 (approximately 1,300,000 euros (EUR))"
+  },
+  {
+   "start": 3986,
+   "end": 4014,
+   "label": "QUANTITY",
+   "text": "approximately EUR 19,000,000"
+  },
+  {
+   "start": 4024,
+   "end": 4056,
+   "label": "DATETIME",
+   "text": "14 August 1998 and 10 March 1999"
+  }
+ ]
+}

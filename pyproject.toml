@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dp-diffuse"
+version = "1.0.0"
+description = "Differentially private paraphrasing with masked diffusion language models"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Rushil Thareja" }, { name = "Yulian Wu" }, { name = "Praneeth Vepakomma" }, { name = "Nils Lukas" },
+]
+keywords = ["differential privacy", "diffusion language models", "text sanitization", "LLaDA", "Dream"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.1",
+  "transformers>=4.46,<4.53",
+  "accelerate>=0.30",
+  "numpy",
+]
+
+[project.optional-dependencies]
+filter = ["opf @ git+https://github.com/openai/privacy-filter"]
+notebooks = ["jupyter", "matplotlib"]
+media = ["pillow", "fonttools"]
+dev = ["pytest"]
+all = ["dp-diffuse[filter,notebooks,media,dev]"]
+
+[project.scripts]
+dp-diffuse = "dp_diffuse.cli:main"
+
+[project.urls]
+Paper = "https://arxiv.org/abs/XXXX.XXXXX"
+
+[tool.setuptools]
+packages = ["dp_diffuse"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
