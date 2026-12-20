@@ -36,7 +36,7 @@ Decoding ends when no eligible position is left: either the canvas is full, or e
 
 <p align="center"><img src="../assets/paper/threat_model.svg" alt="Threat model" width="100%"></p>
 
-Released: the committed positions and tokens of every step, and the final text. Kept inside the decoder: logits, *p*<sub>pub</sub>, *p*<sub>priv</sub>, λ, the scores, the discarded drafts, and the random seed. The adversary is assumed to know the model weights, the instruction, the decoding algorithm and *D*<sub>pub</sub>.
+Released: the committed positions and tokens of every step, and the final text. Kept inside the decoder: logits, *p*<sub>pub</sub>, *p*<sub>priv</sub>, λ, the scores, the discarded drafts, and the random seed. The adversary is assumed to know the model weights, the instruction, the decoding algorithm and *D*<sub>pub</sub>. The defender, who runs DP-Diffuse, is assumed to know exactly which tokens are private, whether from the OpenAI Privacy Filter, another PII detector or their own policy.
 
 ## Randomness
 

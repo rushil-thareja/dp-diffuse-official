@@ -14,7 +14,7 @@ dp.paraphrase(text, spans=my_spans, detect=True)      # yours and the filter's
 
 A span is a character range with a label: `Span(start, end, label)`, `end` exclusive. As JSON, which the command line and the batch script read, it is `{"start": 252, "end": 270, "label": "person"}`.
 
-Any function from text to a list of spans can act as the detector: `DPDiffuse(lm, redactor=my_function)`.
+Any function from text to a list of spans can act as the detector, so another PII model or your own policy works as well as the built-in filter: `DPDiffuse.from_pretrained("llada", redactor=my_function)`. DP-Diffuse assumes the defender knows exactly which tokens are private; it protects the spans it is given and nothing else.
 
 ## The OpenAI Privacy Filter
 

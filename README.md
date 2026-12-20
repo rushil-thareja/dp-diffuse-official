@@ -62,6 +62,8 @@ result = dp.paraphrase(text, spans=spans, detect=True, preset="balanced")
 
 `detect=True` runs the filter as well as using your spans. Leave `spans` out to use the filter alone.
 
+The OpenAI Privacy Filter is built in, but any detector works: another PII model, regular expressions, or your own policy. Pass any function from text to a list of spans, `DPDiffuse.from_pretrained("llada", redactor=my_detector)`, or give the spans directly. DP-Diffuse assumes the defender, whoever runs it, knows exactly which tokens are private; the guarantee covers those spans and nothing else.
+
 **5. Use the result.**
 
 ```python
