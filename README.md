@@ -16,6 +16,10 @@
   <a href="#citation">Paper</a>
 </p>
 
+<p align="center">
+  Rushil Thareja · <a href="mailto:rushil.thareja@mbzuai.ac.ae">rushil.thareja@mbzuai.ac.ae</a>
+</p>
+
 DP-Diffuse rewrites a private document so it can be shared, with a provable bound (ε, δ) on how much the rewrite reveals about the parts you mark as private. It runs locally on a masked diffusion language model, LLaDA or Dream, and finds private spans with the [OpenAI Privacy Filter](https://github.com/openai/privacy-filter) or takes them from you. The guarantee covers the final text and every intermediate step of decoding.
 
 <p align="center">
@@ -147,12 +151,12 @@ Run the tests with `pip install -e ".[dev]" && pytest` (CPU only, about 15 s).
 ## Citation
 
 ```bibtex
-@inproceedings{thareja2027dpdiffuse,
+@misc{thareja2026dpdiffuse,
   title     = {{DP-Diffuse}: Differentially Private Inference for Masked Diffusion Language Models},
   author    = {Thareja, Rushil and Wu, Yulian and Vepakomma, Praneeth and Lukas, Nils},
-  year      = {2027},
+  year      = {2026},
   note      = {arXiv:XXXX.XXXXX}
 }
 ```
 
-The token mixture follows [DP-Fusion](https://github.com/spotai-mbzuai/DP-Fusion-DPI). Apache-2.0 license. Figures in `assets/paper/` are from the paper; JetBrains Mono, used in the animations, is under the SIL Open Font License.
+The token mixture follows [DP-Fusion](https://github.com/spotai-mbzuai/DP-Fusion-DPI). Free for research and other non-commercial use; for commercial use, contact the primary author ([LICENSE](LICENSE)). Figures in `assets/paper/` are from the paper; JetBrains Mono, used in the animations, is under the SIL Open Font License.

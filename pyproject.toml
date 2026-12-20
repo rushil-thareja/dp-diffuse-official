@@ -7,7 +7,7 @@ name = "dp-diffuse"
 version = "1.0.0"
 description = "Differentially private paraphrasing with masked diffusion language models"
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = { file = "LICENSE" }
 requires-python = ">=3.10"
 authors = [
   { name = "Rushil Thareja" }, { name = "Yulian Wu" }, { name = "Praneeth Vepakomma" }, { name = "Nils Lukas" },
@@ -15,7 +15,7 @@ authors = [
 keywords = ["differential privacy", "diffusion language models", "text sanitization", "LLaDA", "Dream"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: Apache Software License",
+  "License :: Other/Proprietary License",
   "Topic :: Security",
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
