@@ -1,10 +1,10 @@
-<!-- Launch video. GitHub plays a video inside a README only from an uploaded attachment, not from a file in the repo.
-     To get a player: edit README.md on github.com, drag the .mp4 onto the empty line below this comment, wait for the
-     https://github.com/user-attachments/assets/… line to appear, delete the <p>…</p> poster block underneath, and commit.
-     Uploads are capped at 10 MB on free plans: use the 720p export (about 9.4 MB), not the 36 MB file in assets/. -->
+<!-- Launch video: the animated WebP plays on its own; the link opens the 720p MP4 through jsDelivr, which plays it
+     with sound in the browser. jsDelivr serves files only from public repositories, and only files up to 20 MB. -->
 
 <p align="center">
-  <a href="assets/DP-Diffuse_launch_v2.mp4"><img src="assets/launch_poster.jpg" alt="DP-Diffuse: launch video" width="100%"></a>
+  <a href="https://cdn.jsdelivr.net/gh/rushil-thareja/dp-diffuse-official@main/assets/DP-Diffuse_launch_v2_web.mp4"><img src="assets/launch_preview.webp" alt="DP-Diffuse: launch video" width="100%"></a>
+  <br>
+  <a href="https://cdn.jsdelivr.net/gh/rushil-thareja/dp-diffuse-official@main/assets/DP-Diffuse_launch_v2_web.mp4">▶ Watch the launch video (2 min, with sound)</a>
 </p>
 
 <p align="center">
