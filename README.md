@@ -2,9 +2,9 @@
      with sound in the browser. jsDelivr serves files only from public repositories, and only files up to 20 MB. -->
 
 <p align="center">
-  <a href="https://cdn.jsdelivr.net/gh/rushil-thareja/dp-diffuse-official@main/assets/DP-Diffuse_launch_v2_web.mp4"><img src="assets/launch_preview.webp" alt="DP-Diffuse: launch video" width="100%"></a>
+  <a href="https://cdn.jsdelivr.net/gh/rushil-thareja/dp-diffuse-official@main/assets/DP-Diffuse_launch_v3_web.mp4"><img src="assets/launch_preview.webp" alt="DP-Diffuse: launch video" width="100%"></a>
   <br>
-  <a href="https://cdn.jsdelivr.net/gh/rushil-thareja/dp-diffuse-official@main/assets/DP-Diffuse_launch_v2_web.mp4">▶ Watch the launch video (2 min, with sound)</a>
+  <a href="https://cdn.jsdelivr.net/gh/rushil-thareja/dp-diffuse-official@main/assets/DP-Diffuse_launch_v3_web.mp4">▶ Watch the launch video (2 min, with sound and subtitles)</a>
 </p>
 
 <p align="center">
