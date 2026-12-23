@@ -12,7 +12,7 @@ requires-python = ">=3.10"
 authors = [
   { name = "Rushil Thareja" }, { name = "Yulian Wu" }, { name = "Praneeth Vepakomma" }, { name = "Nils Lukas" },
 ]
-keywords = ["differential privacy", "diffusion language models", "text sanitization", "LLaDA", "Dream"]
+keywords = ["differential-privacy", "diffusion-language-models", "llm-privacy", "private-inference", "llada", "dream", "pii", "text-sanitization"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "License :: Other/Proprietary License",
@@ -37,7 +37,7 @@ all = ["dp-diffuse[filter,notebooks,media,dev]"]
 dp-diffuse = "dp_diffuse.cli:main"
 
 [project.urls]
-Paper = "https://arxiv.org/abs/XXXX.XXXXX"
+Paper = "https://arxiv.org/abs/2612.33609"
 
 [tool.setuptools]
 packages = ["dp_diffuse"]

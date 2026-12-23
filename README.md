@@ -8,12 +8,18 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.33609"><img src="https://img.shields.io/badge/arXiv-2612.33609-b31b1b.svg" alt="arXiv:2612.33609"></a>
+  <br>
+  <b>Paper:</b> <a href="https://arxiv.org/abs/2612.33609">arxiv.org/abs/2612.33609</a>
+</p>
+
+<p align="center">
   <a href="#install">Install</a> ·
   <a href="#walkthrough">Walkthrough</a> ·
   <a href="#privacy-budgets">Privacy budgets</a> ·
   <a href="notebooks/">Notebooks</a> ·
   <a href="docs/">Docs</a> ·
-  <a href="#citation">Paper</a>
+  <a href="https://arxiv.org/abs/2612.33609">Paper</a>
 </p>
 
 <p align="center">
@@ -155,7 +161,9 @@ Run the tests with `pip install -e ".[dev]" && pytest` (CPU only, about 15 s).
   title     = {{DP-Diffuse}: Differentially Private Inference for Masked Diffusion Language Models},
   author    = {Thareja, Rushil and Wu, Yulian and Vepakomma, Praneeth and Lukas, Nils},
   year      = {2026},
-  note      = {arXiv:XXXX.XXXXX}
+  eprint    = {2612.33609},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2612.33609}
 }
 ```
 
